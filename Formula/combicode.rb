@@ -1,28 +1,28 @@
 class Combicode < Formula
   desc "Pack a codebase into one LLM-friendly file with a code map and line references"
   homepage "https://github.com/aaurelions/combicode"
-  version "4.1.0"
+  version "4.1.1"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/aaurelions/combicode/releases/download/v4.1.0/combicode-x86_64-apple-darwin.tar.gz"
-      sha256 "3518650a374bca0d263e3e89748110fc5c492bbfa715c14fa5b5d4b908ee72c0"
+      url "https://github.com/aaurelions/combicode/releases/download/v4.1.1/combicode-x86_64-apple-darwin.tar.gz"
+      sha256 "f2205832abde2d1bbd5b2592bba08a92da7b75a413b2caaa7d38ab4ce9381211"
     end
     on_arm do
-      url "https://github.com/aaurelions/combicode/releases/download/v4.1.0/combicode-aarch64-apple-darwin.tar.gz"
-      sha256 "2c2ff8c34d6a3111a483e59dd4e682442469a34d637b59f53cf71bb00dd915fe"
+      url "https://github.com/aaurelions/combicode/releases/download/v4.1.1/combicode-aarch64-apple-darwin.tar.gz"
+      sha256 "3067b75c7f4887fb420b4b44f6d22512b41a4a0f43df6104b2478ea0ad950894"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/aaurelions/combicode/releases/download/v4.1.0/combicode-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "3f476fe6ae8dd463d98779d4138170c8852bfc87757cd70f1afc932e5295856a"
+      url "https://github.com/aaurelions/combicode/releases/download/v4.1.1/combicode-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "a761a4f9ab82bea2235d850b71164798cc6acb6ac4507ad6029851e15bfb498c"
     end
     on_arm do
-      url "https://github.com/aaurelions/combicode/releases/download/v4.1.0/combicode-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "bc78b0b5c62c37812dc9aaa8319dc94fd1ad67a779532d25af92fec35f526abf"
+      url "https://github.com/aaurelions/combicode/releases/download/v4.1.1/combicode-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "5f923c60cae7b71d8bde616417ffaad679941de83661b028edd6ee129a6c102e"
     end
   end
 
